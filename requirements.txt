@@ -1,0 +1,9 @@
+flask
+flask-cors
+numpy
+opencv-python
+keras
+scikit-learn
+imutils
+matplotlib
+werkzeug

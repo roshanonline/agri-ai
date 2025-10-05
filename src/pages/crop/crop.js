@@ -15,13 +15,19 @@ const Soil = () => {
   const getData = async (e) => {
     e?.preventDefault();
     if(document.getElementById('image').files.length > 0){
+      setLoad(true);
+      setPrediction("");
       try {
         const data = new FormData();
         data.append('image', document.getElementById('image').files[0]);
         const res = await axios.post("http://localhost:3001/soil", data);
         setSoil(res.data);
+        setPrediction("Success!");
       } catch (error) {
-        console.log(error.data);
+        console.error(error);
+        setPrediction(`Error: ${error.response?.data?.message || error.message || 'Failed to analyze soil'}`); 
+      } finally {
+        setLoad(false);
       }
     }else{
       alert("No image uploaded!");

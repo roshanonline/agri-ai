@@ -14,7 +14,7 @@ function App() {
           <Route path="/" element={<Home />} />
           {/* <Route path="/voice" element={<Voice />} /> */}
           <Route path="/fertilizer" element={<Fertilizer />} />
-          <Route path="/crop" element={<Crop />} />
+          <Route path="/soil" element={<Crop />} />
           {/* <Route path="/sms" element={<SmsService />} /> */}
           <Route path="/disease" element={<Disease />} />
         </Routes>

@@ -1,11 +1,8 @@
-.footerLogo {
-    height: 80px;
-    width: 80px;
-}
 
-.footerBgImg {
-    height: 119px;
-    width: 220px;
+.anusa-logo-footer {
+    width: 32px;
+    height: 32px;
+    filter: brightness(0) invert(1);  /* This will make the logo white to match footer text */
 }
 
 .socialIcons {

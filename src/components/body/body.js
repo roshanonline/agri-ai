@@ -13,7 +13,7 @@ const Body = () => {
           A farmer is a magician,who produce money from the mud
           </p>
           <p className="text-6xl  font-bold text-center uppercase mb-4 text-green-600 ">
-          Sakha
+          Anusa
           </p>
           <p className="text-2xl font-bold text-center text-white">
             We Are Farmers Friend
